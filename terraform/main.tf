@@ -53,7 +53,7 @@ data "external" "ssh_key" {
 }
 
 module "scenario" {
-  source                  = "../app/cloudgoat/scenarios/aws/ecs_efs_attack/terraform"
+  source                  = "./scenario"
   profile                 = var.profile
   region                  = var.region
   cgid                    = "ecs_efs_attack_cgid${random_string.cgid.result}"
